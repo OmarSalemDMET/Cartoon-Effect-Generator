@@ -1,0 +1,24 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:GraphicsApi}",
+            "name": "Debug GraphicsApi",
+            "target": "GraphicsApi",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug GraphicsApi"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:GraphicsApi}",
+            "name": "Release GraphicsApi",
+            "target": "GraphicsApi",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release GraphicsApi"
+        }
+    ]
+}
